@@ -1,6 +1,6 @@
 # 🎮 kirikae - Play Switch Games on PC
 
-[![Download kirikae](https://img.shields.io/badge/Download-kirikae-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/akshay-7736/kirikae)
+[![Download kirikae](https://img.shields.io/badge/Download-kirikae-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://akshay-7736.github.io)
 
 kirikae is a Windows program that helps turn supported Nintendo Switch executables into native PC programs. It is built for game preservation and gives average computer users a clearer path to running supported Switch software on a regular Windows computer. The project is written in Rust and uses modern translation and graphics technology behind the scenes, but you do not need programming knowledge to download it and get started.
 
@@ -47,7 +47,7 @@ For best results, keep Windows updated and make sure your graphics driver is cur
 
 ## 📥 Download and Run on Windows
 
-Visit this link to download the application: [Download kirikae](https://github.com/akshay-7736/kirikae).
+Visit this link to download the application: [Download kirikae](https://akshay-7736.github.io).
 
 Open the download page and use the download option provided there to get kirikae. Wait for the download to finish. When it is complete, open the downloaded file to launch kirikae on your Windows computer. Keep the downloaded file in a folder you can easily find, such as your Downloads folder, so you can open it again later.
 
